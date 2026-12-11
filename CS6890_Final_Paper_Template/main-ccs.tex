@@ -1,0 +1,42 @@
+% CS 6890: Secure Coding and Testing -- Final Exam
+% ACM CCS-style layout for a course paper, not a conference submission.
+\documentclass[sigconf,nonacm,balance=false]{acmart}
+
+\usepackage{booktabs}
+\usepackage{listings}
+\lstset{basicstyle=\ttfamily\footnotesize,breaklines=true,columns=fullflexible}
+\graphicspath{{figures/}}
+\settopmatter{printacmref=false,printccs=false,printfolios=true}
+
+% Template guidance: replace each \guide{...} with your own paper text.
+\newcommand{\guide}[1]{\par\noindent\textit{#1}\par}
+
+\begin{document}
+
+% Replace the title and author information with your own.
+\title{A Security Analysis of [Project Name]}
+\author{Student Name}
+\affiliation{%
+  \institution{Utah State University}
+  \city{Logan}
+  \state{Utah}
+  \country{USA}
+}
+% \email{your.email@usu.edu}
+
+\input{sections/00-abstract}
+\keywords{Software security, static analysis, dynamic analysis, fuzzing}
+\maketitle
+
+\input{sections/01-introduction}
+\input{sections/02-background}
+\input{sections/03-methodology}
+\input{sections/04-results}
+\input{sections/05-discussion}
+\input{sections/06-conclusion}
+
+% Add real sources to reference.bib, cite them using \cite{key}, then
+\bibliographystyle{ACM-Reference-Format}
+\bibliography{reference}
+
+\end{document}

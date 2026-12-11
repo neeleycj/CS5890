@@ -1,0 +1,33 @@
+\section{Evaluation and Results}\label{sec:results}
+
+\guide{Summarize the existing milestone results. Describe the target version, relevant tool configurations, test scope, and available measurements so readers can interpret the findings. Use only results already obtained during the course project.}
+
+\subsection{Static Analysis Results}\label{sec:result-static}
+\guide{Summarize the reported warnings and their categories. Distinguish confirmed defects, false positives, and unresolved warnings, as applicable. Present the available counts and explain the important observations.}
+
+\subsection{Dynamic Analysis Results}\label{sec:result-dynamic}
+\guide{Summarize the test executions and observed runtime diagnostics. Report confirmed defects and their types, where applicable. Explain what the existing tests demonstrate and identify relevant limitations of the observed results.}
+
+\subsection{Fuzzing Results}\label{sec:result-fuzzing}
+\guide{Summarize the completed fuzzing campaign using available measurements, such as duration, executed inputs, coverage, crashes, and confirmed defects. Distinguish raw crashes from distinct underlying defects. Report outcomes accurately, including campaigns that did not identify a defect.}
+
+\subsection{Analysis of Representative Findings}\label{sec:findings}
+\guide{Select representative findings from the milestones and explain the evidence, root cause, triggering conditions, potential security impact, and implemented fixes, where applicable. Include a small code example, sanitizer diagnostic, or existing proof of concept if it helps establish the finding. If no defect was confirmed, discuss representative warnings or test observations and why the evidence does not establish a defect. Identify overlap between techniques rather than counting the same defect more than once in an overall total.}
+
+% Optional: use a compact table to summarize the existing results. For example:
+% \begin{table}[t]
+%   \caption{Summary of milestone results. Replace placeholders with observed data.}
+%   \label{tab:summary}
+%   \centering
+%   \begin{tabular}{lrr}
+%     \toprule
+%     Technique & Reports & Confirmed defects \\
+%     \midrule
+%     Static analysis  & -- & -- \\
+%     Dynamic analysis & -- & -- \\
+%     Fuzzing          & -- & -- \\
+%     \bottomrule
+%   \end{tabular}
+% \end{table}
+% Define what each metric means; the raw report counts may not be directly
+% comparable. Use N/A for uncollected or inapplicable metrics, not invented data.

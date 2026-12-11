@@ -1,0 +1,213 @@
+[1/3] Processing file /home/winton/fall26/cs6890/CS5890/src/main.cpp.
+7654 warnings generated.
+[2/3] Processing file /home/winton/fall26/cs6890/CS5890/src/reader.cpp.
+15298 warnings generated.
+[3/3] Processing file /home/winton/fall26/cs6890/CS5890/src/report.cpp.
+24115 warnings generated.
+/home/winton/fall26/cs6890/CS5890/include/elf_types.hpp:33:5: warning: do not declare C-style arrays, use 'std::array' instead [cppcoreguidelines-avoid-c-arrays,modernize-avoid-c-arrays]
+   33 |     unsigned char e_ident[16];
+      |     ^~~~~~~~~~~~~~~~~~~~~~~~~
+/home/winton/fall26/cs6890/CS5890/include/reader.hpp:6:7: warning: class 'Reader' defines a destructor but does not define a copy constructor, a copy assignment operator, a move constructor or a move assignment operator [cppcoreguidelines-special-member-functions]
+    6 | class Reader
+      |       ^
+/home/winton/fall26/cs6890/CS5890/include/reader.hpp:6:7: warning: class 'Reader' defines a non-default destructor but does not define a copy constructor, a copy assignment operator, a move constructor or a move assignment operator [cppcoreguidelines-special-member-functions]
+/home/winton/fall26/cs6890/CS5890/src/main.cpp:18:47: warning: do not use 'std::endl' with streams; use '\n' instead [performance-avoid-endl]
+   18 |         std::cerr << "Error: " << e.what() << std::endl;
+      |                                               ^~~~~~~~~
+      |                                               '\n'
+/home/winton/fall26/cs6890/CS5890/src/reader.cpp:24:5: warning: do not declare C-style arrays, use 'std::array' instead [cppcoreguidelines-avoid-c-arrays,modernize-avoid-c-arrays]
+   24 |     unsigned char e_ident[16];
+      |     ^~~~~~~~~~~~~~~~~~~~~~~~~
+/home/winton/fall26/cs6890/CS5890/src/reader.cpp:25:10: warning: variable 'machineByte' is not initialized [cppcoreguidelines-init-variables]
+   25 |     char machineByte;
+      |          ^          
+      |                      = 0
+/home/winton/fall26/cs6890/CS5890/src/reader.cpp:34:21: warning: do not use reinterpret_cast [cppcoreguidelines-pro-type-reinterpret-cast]
+   34 |     fileStream.read(reinterpret_cast<char*>(e_ident), 16);
+      |                     ^
+/home/winton/fall26/cs6890/CS5890/src/reader.cpp:54:9: warning: boolean expression can be simplified by DeMorgan's theorem [readability-simplify-boolean-expr]
+   54 |     if (!(e_ident[0] == 0x7f && e_ident[1] == 'E' && e_ident[2] == 'L' && e_ident[3] == 'F'))
+      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+      |                      !=      ||            !=     ||            !=     ||            !=
+/home/winton/fall26/cs6890/CS5890/src/reader.cpp:86:21: warning: do not use reinterpret_cast [cppcoreguidelines-pro-type-reinterpret-cast]
+   86 |     fileStream.read(reinterpret_cast<char*>(&ehdr), sizeof(ehdr));
+      |                     ^
+/home/winton/fall26/cs6890/CS5890/src/reader.cpp:98:5: warning: uninitialized record type: 'ph' [cppcoreguidelines-pro-type-member-init]
+   98 |     programHeader ph;
+      |     ^               
+      |                     {}
+/home/winton/fall26/cs6890/CS5890/src/reader.cpp:99:5: warning: variable 'ehdr' of type 'Elf64_Ehdr' can be declared 'const' [misc-const-correctness]
+   99 |     Elf64_Ehdr ehdr = getElf64_Ehdr();
+      |     ^
+      |                const 
+/home/winton/fall26/cs6890/CS5890/src/reader.cpp:102:22: warning: narrowing conversion from 'uint64_t' (aka 'unsigned long') to signed type 'streamoff' (aka 'long') is implementation-defined [bugprone-narrowing-conversions,cppcoreguidelines-narrowing-conversions]
+  102 |     fileStream.seekg(ehdr.e_phoff);
+      |                      ^
+/home/winton/fall26/cs6890/CS5890/src/reader.cpp:109:21: warning: do not use reinterpret_cast [cppcoreguidelines-pro-type-reinterpret-cast]
+  109 |     fileStream.read(reinterpret_cast<char*>(&ph), sizeof(ph));
+      |                     ^
+/home/winton/fall26/cs6890/CS5890/src/reader.cpp:121:5: warning: uninitialized record type: 'sh' [cppcoreguidelines-pro-type-member-init]
+  121 |     sectionHeader sh;
+      |     ^               
+      |                     {}
+/home/winton/fall26/cs6890/CS5890/src/reader.cpp:122:5: warning: variable 'ehdr' of type 'Elf64_Ehdr' can be declared 'const' [misc-const-correctness]
+  122 |     Elf64_Ehdr ehdr = getElf64_Ehdr();
+      |     ^
+      |                const 
+/home/winton/fall26/cs6890/CS5890/src/reader.cpp:125:22: warning: narrowing conversion from 'uint64_t' (aka 'unsigned long') to signed type 'streamoff' (aka 'long') is implementation-defined [bugprone-narrowing-conversions,cppcoreguidelines-narrowing-conversions]
+  125 |     fileStream.seekg(ehdr.e_shoff);
+      |                      ^
+/home/winton/fall26/cs6890/CS5890/src/reader.cpp:132:21: warning: do not use reinterpret_cast [cppcoreguidelines-pro-type-reinterpret-cast]
+  132 |     fileStream.read(reinterpret_cast<char*>(&sh), sizeof(sh));
+      |                     ^
+/home/winton/fall26/cs6890/CS5890/src/reader.cpp:144:5: warning: variable 'ehdr' of type 'Elf64_Ehdr' can be declared 'const' [misc-const-correctness]
+  144 |     Elf64_Ehdr ehdr = getElf64_Ehdr();
+      |     ^
+      |                const 
+/home/winton/fall26/cs6890/CS5890/src/reader.cpp:145:5: warning: uninitialized record type: 'ph' [cppcoreguidelines-pro-type-member-init]
+  145 |     programHeader ph;
+      |     ^               
+      |                     {}
+/home/winton/fall26/cs6890/CS5890/src/reader.cpp:147:5: warning: variable 'entryOffset' of type 'uint64_t' (aka 'unsigned long') can be declared 'const' [misc-const-correctness]
+  147 |     uint64_t entryOffset = ehdr.e_phoff + static_cast<uint64_t>(index) * ehdr.e_phentsize;
+      |     ^
+      |              const 
+/home/winton/fall26/cs6890/CS5890/src/reader.cpp:147:43: warning: '*' has higher precedence than '+'; add parentheses to explicitly specify the order of operations [readability-math-missing-parentheses]
+  147 |     uint64_t entryOffset = ehdr.e_phoff + static_cast<uint64_t>(index) * ehdr.e_phentsize;
+      |                                           ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+      |                                           (                                              )
+/home/winton/fall26/cs6890/CS5890/src/reader.cpp:150:22: warning: narrowing conversion from 'uint64_t' (aka 'unsigned long') to signed type 'streamoff' (aka 'long') is implementation-defined [bugprone-narrowing-conversions,cppcoreguidelines-narrowing-conversions]
+  150 |     fileStream.seekg(entryOffset);
+      |                      ^
+/home/winton/fall26/cs6890/CS5890/src/reader.cpp:156:21: warning: do not use reinterpret_cast [cppcoreguidelines-pro-type-reinterpret-cast]
+  156 |     fileStream.read(reinterpret_cast<char*>(&ph), sizeof(ph));
+      |                     ^
+/home/winton/fall26/cs6890/CS5890/src/reader.cpp:167:5: warning: variable 'ehdr' of type 'Elf64_Ehdr' can be declared 'const' [misc-const-correctness]
+  167 |     Elf64_Ehdr ehdr = getElf64_Ehdr();
+      |     ^
+      |                const 
+/home/winton/fall26/cs6890/CS5890/src/reader.cpp:168:5: warning: uninitialized record type: 'sh' [cppcoreguidelines-pro-type-member-init]
+  168 |     sectionHeader sh;
+      |     ^               
+      |                     {}
+/home/winton/fall26/cs6890/CS5890/src/reader.cpp:170:5: warning: variable 'entryOffset' of type 'uint64_t' (aka 'unsigned long') can be declared 'const' [misc-const-correctness]
+  170 |     uint64_t entryOffset = ehdr.e_shoff + static_cast<uint64_t>(index) * ehdr.e_shentsize;
+      |     ^
+      |              const 
+/home/winton/fall26/cs6890/CS5890/src/reader.cpp:170:43: warning: '*' has higher precedence than '+'; add parentheses to explicitly specify the order of operations [readability-math-missing-parentheses]
+  170 |     uint64_t entryOffset = ehdr.e_shoff + static_cast<uint64_t>(index) * ehdr.e_shentsize;
+      |                                           ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+      |                                           (                                              )
+/home/winton/fall26/cs6890/CS5890/src/reader.cpp:173:22: warning: narrowing conversion from 'uint64_t' (aka 'unsigned long') to signed type 'streamoff' (aka 'long') is implementation-defined [bugprone-narrowing-conversions,cppcoreguidelines-narrowing-conversions]
+  173 |     fileStream.seekg(entryOffset);
+      |                      ^
+/home/winton/fall26/cs6890/CS5890/src/reader.cpp:179:21: warning: do not use reinterpret_cast [cppcoreguidelines-pro-type-reinterpret-cast]
+  179 |     fileStream.read(reinterpret_cast<char*>(&sh), sizeof(sh));
+      |                     ^
+/home/winton/fall26/cs6890/CS5890/src/reader.cpp:191:22: warning: narrowing conversion from 'uint64_t' (aka 'unsigned long') to signed type 'streamoff' (aka 'long') is implementation-defined [bugprone-narrowing-conversions,cppcoreguidelines-narrowing-conversions]
+  191 |     fileStream.seekg(offset);
+      |                      ^
+/home/winton/fall26/cs6890/CS5890/src/reader.cpp:198:10: warning: variable 'c' is not initialized [cppcoreguidelines-init-variables]
+  198 |     char c;
+      |          ^
+      |            = 0
+/home/winton/fall26/cs6890/CS5890/src/reader.cpp:208:5: warning: variable 'strtab' of type 'sectionHeader' can be declared 'const' [misc-const-correctness]
+  208 |     sectionHeader strtab = getSectionHeaderAt(shstrndx);
+      |     ^
+      |                   const 
+/home/winton/fall26/cs6890/CS5890/src/reader.cpp:214:5: warning: variable 'ehdr' of type 'Elf64_Ehdr' can be declared 'const' [misc-const-correctness]
+  214 |     Elf64_Ehdr ehdr = getElf64_Ehdr();
+      |     ^
+      |                const 
+/home/winton/fall26/cs6890/CS5890/src/reader.cpp:228:5: warning: variable 'ehdr' of type 'Elf64_Ehdr' can be declared 'const' [misc-const-correctness]
+  228 |     Elf64_Ehdr ehdr = getElf64_Ehdr();
+      |     ^
+      |                const 
+/home/winton/fall26/cs6890/CS5890/src/report.cpp:10:49: warning: initialization of 'kObjectTypes' with static storage duration may throw an exception that cannot be caught [bugprone-throwing-static-initialization,cert-err58-cpp]
+   10 | const std::unordered_map<uint16_t, std::string> kObjectTypes = {
+      |                                                 ^
+/usr/bin/../lib64/gcc/x86_64-pc-linux-gnu/16/../../../../include/c++/16/bits/unordered_map.h:237:7: note: possibly throwing constructor declared here
+  237 |       unordered_map(initializer_list<value_type> __l,
+      |       ^
+/home/winton/fall26/cs6890/CS5890/src/report.cpp:14:49: warning: initialization of 'kObjectTypeDescriptions' with static storage duration may throw an exception that cannot be caught [bugprone-throwing-static-initialization,cert-err58-cpp]
+   14 | const std::unordered_map<uint16_t, std::string> kObjectTypeDescriptions = {
+      |                                                 ^
+/usr/bin/../lib64/gcc/x86_64-pc-linux-gnu/16/../../../../include/c++/16/bits/unordered_map.h:237:7: note: possibly throwing constructor declared here
+  237 |       unordered_map(initializer_list<value_type> __l,
+      |       ^
+/home/winton/fall26/cs6890/CS5890/src/report.cpp:21:49: warning: initialization of 'kMachines' with static storage duration may throw an exception that cannot be caught [bugprone-throwing-static-initialization,cert-err58-cpp]
+   21 | const std::unordered_map<uint16_t, std::string> kMachines = {
+      |                                                 ^
+/usr/bin/../lib64/gcc/x86_64-pc-linux-gnu/16/../../../../include/c++/16/bits/unordered_map.h:237:7: note: possibly throwing constructor declared here
+  237 |       unordered_map(initializer_list<value_type> __l,
+      |       ^
+/home/winton/fall26/cs6890/CS5890/src/report.cpp:25:49: warning: initialization of 'kSegmentTypes' with static storage duration may throw an exception that cannot be caught [bugprone-throwing-static-initialization,cert-err58-cpp]
+   25 | const std::unordered_map<uint32_t, std::string> kSegmentTypes = {
+      |                                                 ^
+/usr/bin/../lib64/gcc/x86_64-pc-linux-gnu/16/../../../../include/c++/16/bits/unordered_map.h:237:7: note: possibly throwing constructor declared here
+  237 |       unordered_map(initializer_list<value_type> __l,
+      |       ^
+/home/winton/fall26/cs6890/CS5890/src/report.cpp:33:49: warning: initialization of 'kSectionTypes' with static storage duration may throw an exception that cannot be caught [bugprone-throwing-static-initialization,cert-err58-cpp]
+   33 | const std::unordered_map<uint32_t, std::string> kSectionTypes = {
+      |                                                 ^
+/usr/bin/../lib64/gcc/x86_64-pc-linux-gnu/16/../../../../include/c++/16/bits/unordered_map.h:237:7: note: possibly throwing constructor declared here
+  237 |       unordered_map(initializer_list<value_type> __l,
+      |       ^
+/home/winton/fall26/cs6890/CS5890/src/report.cpp:82:14: warning: implicit conversion 'uint32_t' (aka 'unsigned int') -> 'bool' [readability-implicit-bool-conversion]
+   82 |     flags += (p_flags & 0x4) ? 'R' : '-'; // PF_R
+      |              ^
+      |              (               != 0u)
+/home/winton/fall26/cs6890/CS5890/src/report.cpp:83:14: warning: implicit conversion 'uint32_t' (aka 'unsigned int') -> 'bool' [readability-implicit-bool-conversion]
+   83 |     flags += (p_flags & 0x2) ? 'W' : '-'; // PF_W
+      |              ^
+      |              (               != 0u)
+/home/winton/fall26/cs6890/CS5890/src/report.cpp:84:14: warning: implicit conversion 'uint32_t' (aka 'unsigned int') -> 'bool' [readability-implicit-bool-conversion]
+   84 |     flags += (p_flags & 0x1) ? 'E' : '-'; // PF_X
+      |              ^
+      |              (               != 0u)
+/home/winton/fall26/cs6890/CS5890/src/report.cpp:91:9: warning: implicit conversion 'uint64_t' (aka 'unsigned long') -> 'bool' [readability-implicit-bool-conversion]
+   91 |     if (sh_flags & 0x1) flags += 'W'; // SHF_WRITE
+      |         ^             
+      |         (             ) != 0u
+/home/winton/fall26/cs6890/CS5890/src/report.cpp:91:24: warning: statement should be inside braces [readability-braces-around-statements]
+   91 |     if (sh_flags & 0x1) flags += 'W'; // SHF_WRITE
+      |                        ^                          
+      |                         {
+/home/winton/fall26/cs6890/CS5890/src/report.cpp:92:9: warning: implicit conversion 'uint64_t' (aka 'unsigned long') -> 'bool' [readability-implicit-bool-conversion]
+   92 |     if (sh_flags & 0x2) flags += 'A'; // SHF_ALLOC
+      |         ^             
+      |         (             ) != 0u
+/home/winton/fall26/cs6890/CS5890/src/report.cpp:92:24: warning: statement should be inside braces [readability-braces-around-statements]
+   92 |     if (sh_flags & 0x2) flags += 'A'; // SHF_ALLOC
+      |                        ^                          
+      |                         {
+/home/winton/fall26/cs6890/CS5890/src/report.cpp:93:9: warning: implicit conversion 'uint64_t' (aka 'unsigned long') -> 'bool' [readability-implicit-bool-conversion]
+   93 |     if (sh_flags & 0x4) flags += 'X'; // SHF_EXECINSTR
+      |         ^             
+      |         (             ) != 0u
+/home/winton/fall26/cs6890/CS5890/src/report.cpp:93:24: warning: statement should be inside braces [readability-braces-around-statements]
+   93 |     if (sh_flags & 0x4) flags += 'X'; // SHF_EXECINSTR
+      |                        ^                              
+      |                         {
+/home/winton/fall26/cs6890/CS5890/src/report.cpp:99:5: warning: variable 'description' of type 'std::string' (aka 'basic_string<char>') can be declared 'const' [misc-const-correctness]
+   99 |     std::string description = decodeObjectTypeDescription(ehdr.e_type);
+      |     ^
+      |                 const 
+/home/winton/fall26/cs6890/CS5890/src/report.cpp:165:9: warning: variable 'name' of type 'std::string' (aka 'basic_string<char>') can be declared 'const' [misc-const-correctness]
+  165 |         std::string name = reader.resolveSectionName(sh.sh_name, shstrndx);
+      |         ^
+      |                     const 
+/home/winton/fall26/cs6890/CS5890/src/report.cpp:183:5: warning: variable 'ehdr' of type 'Elf64_Ehdr' can be declared 'const' [misc-const-correctness]
+  183 |     Elf64_Ehdr ehdr = reader.getElf64_Ehdr();
+      |     ^
+      |                const 
+/home/winton/fall26/cs6890/CS5890/src/report.cpp:190:5: warning: variable 'programHeaders' of type 'std::vector<programHeader>' can be declared 'const' [misc-const-correctness]
+  190 |     std::vector<programHeader> programHeaders = reader.getProgramHeaders();
+      |     ^
+      |                                const 
+/home/winton/fall26/cs6890/CS5890/src/report.cpp:191:5: warning: variable 'sectionHeaders' of type 'std::vector<sectionHeader>' can be declared 'const' [misc-const-correctness]
+  191 |     std::vector<sectionHeader> sectionHeaders = reader.getSectionHeaders();
+      |     ^
+      |                                const 
+Suppressed 24045 warnings (24028 in non-user code, 17 with check filters).
+Use -header-filter=.* or leave it as default to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.

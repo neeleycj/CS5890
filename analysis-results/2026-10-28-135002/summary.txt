@@ -1,0 +1,30 @@
+Static analysis summary (default mode) - Wed Oct 28 01:50:13 PM MDT 2026
+
+scan-build:  0 bug(s)
+warnings:    6 unique warning(s)  -> /home/winton/fall26/cs6890/CS5890/analysis-results/2026-10-28-135002/warnings.log
+clang-tidy:  17 unique warning(s)  -> /home/winton/fall26/cs6890/CS5890/analysis-results/2026-10-28-135002/clang-tidy.log
+
+Warnings by location:
+src/main.cpp:18:47: warning: do not use 'std::endl' with streams; use '\n' instead [performance-avoid-endl]
+src/reader.cpp:25:10: warning: variable 'machineByte' is not initialized [cppcoreguidelines-init-variables]
+src/reader.cpp:27:19: warning: declaration shadows a field of 'Reader' [-Wshadow]
+src/reader.cpp:98:5: warning: uninitialized record type: 'ph' [cppcoreguidelines-pro-type-member-init]
+src/reader.cpp:102:22: warning: narrowing conversion from 'uint64_t' (aka 'unsigned long') to signed type 'streamoff' (aka 'long') is implementation-defined [bugprone-narrowing-conversions,cppcoreguidelines-narrowing-conversions]
+src/reader.cpp:102:27: warning: implicit conversion changes signedness: 'uint64_t' (aka 'unsigned long') to 'streamoff' (aka 'long') [-Wsign-conversion]
+src/reader.cpp:121:5: warning: uninitialized record type: 'sh' [cppcoreguidelines-pro-type-member-init]
+src/reader.cpp:125:22: warning: narrowing conversion from 'uint64_t' (aka 'unsigned long') to signed type 'streamoff' (aka 'long') is implementation-defined [bugprone-narrowing-conversions,cppcoreguidelines-narrowing-conversions]
+src/reader.cpp:125:27: warning: implicit conversion changes signedness: 'uint64_t' (aka 'unsigned long') to 'streamoff' (aka 'long') [-Wsign-conversion]
+src/reader.cpp:145:5: warning: uninitialized record type: 'ph' [cppcoreguidelines-pro-type-member-init]
+src/reader.cpp:150:22: warning: implicit conversion changes signedness: 'uint64_t' (aka 'unsigned long') to 'streamoff' (aka 'long') [-Wsign-conversion]
+src/reader.cpp:150:22: warning: narrowing conversion from 'uint64_t' (aka 'unsigned long') to signed type 'streamoff' (aka 'long') is implementation-defined [bugprone-narrowing-conversions,cppcoreguidelines-narrowing-conversions]
+src/reader.cpp:168:5: warning: uninitialized record type: 'sh' [cppcoreguidelines-pro-type-member-init]
+src/reader.cpp:173:22: warning: implicit conversion changes signedness: 'uint64_t' (aka 'unsigned long') to 'streamoff' (aka 'long') [-Wsign-conversion]
+src/reader.cpp:173:22: warning: narrowing conversion from 'uint64_t' (aka 'unsigned long') to signed type 'streamoff' (aka 'long') is implementation-defined [bugprone-narrowing-conversions,cppcoreguidelines-narrowing-conversions]
+src/reader.cpp:191:22: warning: implicit conversion changes signedness: 'uint64_t' (aka 'unsigned long') to 'streamoff' (aka 'long') [-Wsign-conversion]
+src/reader.cpp:191:22: warning: narrowing conversion from 'uint64_t' (aka 'unsigned long') to signed type 'streamoff' (aka 'long') is implementation-defined [bugprone-narrowing-conversions,cppcoreguidelines-narrowing-conversions]
+src/reader.cpp:198:10: warning: variable 'c' is not initialized [cppcoreguidelines-init-variables]
+src/report.cpp:10:49: warning: initialization of 'kObjectTypes' with static storage duration may throw an exception that cannot be caught [bugprone-throwing-static-initialization,cert-err58-cpp]
+src/report.cpp:14:49: warning: initialization of 'kObjectTypeDescriptions' with static storage duration may throw an exception that cannot be caught [bugprone-throwing-static-initialization,cert-err58-cpp]
+src/report.cpp:21:49: warning: initialization of 'kMachines' with static storage duration may throw an exception that cannot be caught [bugprone-throwing-static-initialization,cert-err58-cpp]
+src/report.cpp:25:49: warning: initialization of 'kSegmentTypes' with static storage duration may throw an exception that cannot be caught [bugprone-throwing-static-initialization,cert-err58-cpp]
+src/report.cpp:33:49: warning: initialization of 'kSectionTypes' with static storage duration may throw an exception that cannot be caught [bugprone-throwing-static-initialization,cert-err58-cpp]

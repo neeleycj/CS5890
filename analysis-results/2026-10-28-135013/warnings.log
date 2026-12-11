@@ -1,0 +1,63 @@
+-- The CXX compiler identification is Clang 22.1.8
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/clang++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Configuring done (0.3s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/winton/fall26/cs6890/CS5890/build-analysis/warnings
+[ 75%] Building CXX object CMakeFiles/main.dir/src/report.cpp.o
+[ 75%] Building CXX object CMakeFiles/main.dir/src/main.cpp.o
+[ 75%] Building CXX object CMakeFiles/main.dir/src/reader.cpp.o
+/home/winton/fall26/cs6890/CS5890/src/reader.cpp:6:35: warning: constructor parameter 'filePath' shadows the field 'filePath' of 'Reader' [-Wshadow-field-in-constructor]
+    6 | Reader::Reader(const std::string& filePath) : filePath(filePath), fileStream(filePath, std::ios::binary)
+      |                                   ^
+/home/winton/fall26/cs6890/CS5890/include/reader.hpp:9:17: note: previous declaration is here
+    9 |     std::string filePath;
+      |                 ^
+/home/winton/fall26/cs6890/CS5890/src/reader.cpp:27:19: warning: declaration shadows a field of 'Reader' [-Wshadow]
+   27 |     std::ifstream fileStream(filePath, std::ios::binary);
+      |                   ^
+/home/winton/fall26/cs6890/CS5890/include/reader.hpp:10:19: note: previous declaration is here
+   10 |     std::ifstream fileStream;
+      |                   ^
+/home/winton/fall26/cs6890/CS5890/src/reader.cpp:102:27: warning: implicit conversion changes signedness: 'uint64_t' (aka 'unsigned long') to 'streamoff' (aka 'long') [-Wsign-conversion]
+  102 |     fileStream.seekg(ehdr.e_phoff);
+      |                      ~~~~~^~~~~~~
+/home/winton/fall26/cs6890/CS5890/src/reader.cpp:125:27: warning: implicit conversion changes signedness: 'uint64_t' (aka 'unsigned long') to 'streamoff' (aka 'long') [-Wsign-conversion]
+  125 |     fileStream.seekg(ehdr.e_shoff);
+      |                      ~~~~~^~~~~~~
+/home/winton/fall26/cs6890/CS5890/src/reader.cpp:150:22: warning: implicit conversion changes signedness: 'uint64_t' (aka 'unsigned long') to 'streamoff' (aka 'long') [-Wsign-conversion]
+  150 |     fileStream.seekg(entryOffset);
+      |                      ^~~~~~~~~~~
+/home/winton/fall26/cs6890/CS5890/src/reader.cpp:173:22: warning: implicit conversion changes signedness: 'uint64_t' (aka 'unsigned long') to 'streamoff' (aka 'long') [-Wsign-conversion]
+  173 |     fileStream.seekg(entryOffset);
+      |                      ^~~~~~~~~~~
+/home/winton/fall26/cs6890/CS5890/src/reader.cpp:191:22: warning: implicit conversion changes signedness: 'uint64_t' (aka 'unsigned long') to 'streamoff' (aka 'long') [-Wsign-conversion]
+  191 |     fileStream.seekg(offset);
+      |                      ^~~~~~
+/home/winton/fall26/cs6890/CS5890/src/report.cpp:10:49: warning: declaration requires an exit-time destructor [-Wexit-time-destructors]
+   10 | const std::unordered_map<uint16_t, std::string> kObjectTypes = {
+      |                                                 ^
+/home/winton/fall26/cs6890/CS5890/src/report.cpp:10:49: warning: declaration requires a global destructor [-Wglobal-constructors]
+/home/winton/fall26/cs6890/CS5890/src/report.cpp:14:49: warning: declaration requires an exit-time destructor [-Wexit-time-destructors]
+   14 | const std::unordered_map<uint16_t, std::string> kObjectTypeDescriptions = {
+      |                                                 ^
+/home/winton/fall26/cs6890/CS5890/src/report.cpp:14:49: warning: declaration requires a global destructor [-Wglobal-constructors]
+/home/winton/fall26/cs6890/CS5890/src/report.cpp:21:49: warning: declaration requires an exit-time destructor [-Wexit-time-destructors]
+   21 | const std::unordered_map<uint16_t, std::string> kMachines = {
+      |                                                 ^
+/home/winton/fall26/cs6890/CS5890/src/report.cpp:21:49: warning: declaration requires a global destructor [-Wglobal-constructors]
+7 warnings generated.
+/home/winton/fall26/cs6890/CS5890/src/report.cpp:25:49: warning: declaration requires an exit-time destructor [-Wexit-time-destructors]
+   25 | const std::unordered_map<uint32_t, std::string> kSegmentTypes = {
+      |                                                 ^
+/home/winton/fall26/cs6890/CS5890/src/report.cpp:25:49: warning: declaration requires a global destructor [-Wglobal-constructors]
+/home/winton/fall26/cs6890/CS5890/src/report.cpp:33:49: warning: declaration requires an exit-time destructor [-Wexit-time-destructors]
+   33 | const std::unordered_map<uint32_t, std::string> kSectionTypes = {
+      |                                                 ^
+/home/winton/fall26/cs6890/CS5890/src/report.cpp:33:49: warning: declaration requires a global destructor [-Wglobal-constructors]
+10 warnings generated.
+[100%] Linking CXX executable main
+[100%] Built target main

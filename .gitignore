@@ -3,3 +3,4 @@ build-analysis/
 static-analysis/analysis-results/
 static-analysis/build-analysis/
 dynamic_analysis/results/
+fuzzing/workspace/

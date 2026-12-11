@@ -1,0 +1,24 @@
+scan-build: Using '/usr/bin/clang-22' for static analysis
+-- The CXX compiler identification is Clang 22.1.8
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/lib/clang/c++-analyzer - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Configuring done (0.6s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/winton/fall26/cs6890/CS5890/build-analysis/scan-build
+scan-build: Analysis run complete.
+scan-build: Analysis results (plist files) deposited in '/home/winton/fall26/cs6890/CS5890/analysis-results/2026-10-28-135002/scan-build/2026-10-28-135002-357995-1'
+scan-build: Removing directory '/home/winton/fall26/cs6890/CS5890/analysis-results/2026-10-28-135002/scan-build/2026-10-28-135002-357995-1' because it contains no reports.
+scan-build: No bugs found.
+scan-build: Using '/usr/bin/clang-22' for static analysis
+[ 75%] Building CXX object CMakeFiles/main.dir/src/main.cpp.o
+[ 75%] Building CXX object CMakeFiles/main.dir/src/report.cpp.o
+[ 75%] Building CXX object CMakeFiles/main.dir/src/reader.cpp.o
+[100%] Linking CXX executable main
+[100%] Built target main
+scan-build: Analysis run complete.
+scan-build: Analysis results (plist files) deposited in '/home/winton/fall26/cs6890/CS5890/analysis-results/2026-10-28-135002/scan-build/2026-10-28-135002-358040-1'
+scan-build: Removing directory '/home/winton/fall26/cs6890/CS5890/analysis-results/2026-10-28-135002/scan-build/2026-10-28-135002-358040-1' because it contains no reports.
+scan-build: No bugs found.
